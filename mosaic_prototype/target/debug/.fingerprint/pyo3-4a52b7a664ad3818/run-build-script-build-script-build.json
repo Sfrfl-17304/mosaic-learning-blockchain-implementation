@@ -1,0 +1,1 @@
+{"rustc":5470738401306409665,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[9971708383300469142,"build_script_build",false,2674769580540183728],[16550420230665005440,"build_script_build",false,2124878570135774405]],"local":[{"RerunIfEnvChanged":{"var":"PYO3_BUILD_EXTENSION_MODULE","val":null}}],"rustflags":[],"config":0,"compile_kind":0}

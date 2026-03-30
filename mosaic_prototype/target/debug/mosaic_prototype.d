@@ -1,0 +1,1 @@
+/home/sfrfl/Formatable/UIR/BlockChain/Projet/mosaic-learning-blockchain-implementation/mosaic_prototype/target/debug/mosaic_prototype: /home/sfrfl/Formatable/UIR/BlockChain/Projet/mosaic-learning-blockchain-implementation/mosaic_prototype/src/main.rs

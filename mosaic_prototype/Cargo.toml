@@ -1,0 +1,12 @@
+[package]
+name = "mosaic_prototype"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+sha2 = "0.10"
+rand = "0.8"
+pyo3 = { version = "0.28.2", features = ["auto-initialize"] }
+
+rayon = { version = "1.10", optional = true }
+bytemuck = "1.7"
